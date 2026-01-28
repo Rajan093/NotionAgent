@@ -1,0 +1,56 @@
+{
+  "server_name": "notion",
+  "server_type": "mcp",
+  "connection": {
+    "type": "stdio",
+    "command": "npx",
+    "args": [
+      "-y",
+      "@notionhq/notion-mcp-server"
+    ]
+  },
+  "tools": [
+    {
+      "name": "notion-fetch",
+      "description": "Retrieves content from a Notion page or database by its URL",
+      "parameters": {
+        "url": {
+          "type": "string",
+          "description": "The URL of the Notion page or database"
+        }
+      }
+    },
+    {
+      "name": "notion-create-pages",
+      "description": "Creates one or more Notion pages with specified properties and content",
+      "parameters": {
+        "parent": {
+          "type": "string",
+          "description": "Parent page or database URL (optional)"
+        },
+        "title": {
+          "type": "string",
+          "description": "Title of the page"
+        },
+        "content": {
+          "type": "string",
+          "description": "Content of the page"
+        }
+      }
+    },
+    {
+      "name": "notion-update-page",
+      "description": "Update a Notion page's properties or content",
+      "parameters": {
+        "url": {
+          "type": "string",
+          "description": "The URL of the Notion page to update"
+        },
+        "updates": {
+          "type": "object",
+          "description": "Properties and content to update"
+        }
+      }
+    }
+  ]
+}

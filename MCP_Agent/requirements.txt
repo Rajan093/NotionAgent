@@ -1,0 +1,21 @@
+# MCP SDK
+mcp
+
+# LLM APIs (choose the one you'll use)
+google-generativeai  # For Google Gemini
+# openai             # Uncomment if using OpenAI
+# anthropic          # Uncomment if using Anthropic Claude
+
+# Core utilities
+python-dotenv        # Environment variable management
+requests             # HTTP requests
+pydantic>=2.0        # Data validation and settings management
+asyncio-mqtt         # Async I/O support
+
+# Rich terminal output (optional but recommended)
+rich                 # Beautiful terminal formatting
+
+# Development dependencies
+pytest               # Testing framework
+pytest-asyncio       # Async testing support
+black                # Code formatting
